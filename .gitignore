@@ -1,0 +1,4 @@
+data/*.db*
+data/relatorio-*
+.env
+node_modules

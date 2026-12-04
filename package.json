@@ -1,0 +1,14 @@
+{
+  "name": "vianacar-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Viana Car — sistema de gestão de oficina, frotas e financeiro (substitui a planilha VIANACAR_MANAGER)",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "import": "node --disable-warning=ExperimentalWarning scripts/import.js",
+    "create-user": "node --disable-warning=ExperimentalWarning scripts/create-user.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.mjs"
+  }
+}
